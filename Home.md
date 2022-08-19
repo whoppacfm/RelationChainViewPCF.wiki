@@ -1,9 +1,9 @@
-Relation Chain View PCF
+**Relation Chain View PCF**
 <br/>
 ![image](https://user-images.githubusercontent.com/13801775/185634720-7606e3df-9d2b-432d-ac2c-266f18905e8b.png)
 <br/>
 <br/>
-Example Config
+**Example Config**
 <br/>
 <br/>
 The current record should with the control has to be set as active
