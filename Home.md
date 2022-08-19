@@ -5,7 +5,6 @@
 <br/>
 **Example Config**
 <br/>
-<br/>
 The current record should with the control has to be set as active
 <br/>
 <br/>
